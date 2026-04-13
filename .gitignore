@@ -1,0 +1,25 @@
+# 忽略日志文件
+*.log
+# 忽略构建产物
+/dist/
+/build/
+/node_modules/
+# 忽略敏感信息
+.env
+# 忽略IDE配置
+.vscode/
+.idea/
+*.swp
+# 忽略Git自身
+.git
+
+# 忽略缓存和临时文件
+__pycache__/
+*.pyc
+.claude/
+
+# 忽略模型
+
+Qwen3-VL-4B-Instruc/
+act/
+dataset_tools/
